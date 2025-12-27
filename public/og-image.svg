@@ -1,0 +1,53 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <defs>
+    <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#EAB308;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CA8A04;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(600, 220)">
+    <path d="M30 -100L-70 40H20L-10 160L90 20H0L30 -100Z"
+          fill="url(#gold-gradient)"
+          stroke="#FCD34D"
+          stroke-width="4"
+          stroke-linejoin="round"/>
+
+    <path d="M30 -100L-70 40H20L-10 160L90 20H0L30 -100Z"
+          fill="url(#gold-gradient)"
+          opacity="0.3"
+          filter="blur(20px)"/>
+  </g>
+
+  <text x="600" y="420"
+        font-family="'Cinzel', serif"
+        font-size="72"
+        font-weight="900"
+        fill="url(#gold-gradient)"
+        text-anchor="middle"
+        letter-spacing="4">
+    ZEUS' LEGACY
+  </text>
+
+  <text x="600" y="480"
+        font-family="'Cinzel', serif"
+        font-size="28"
+        font-weight="400"
+        fill="#94A3B8"
+        text-anchor="middle"
+        letter-spacing="2">
+    A Text-Based Browser RPG
+  </text>
+
+  <rect x="400" y="500" width="400" height="2" fill="#EAB308" opacity="0.3"/>
+
+  <circle cx="200" cy="100" r="2" fill="#EAB308" opacity="0.5"/>
+  <circle cx="950" cy="150" r="3" fill="#EAB308" opacity="0.4"/>
+  <circle cx="150" cy="500" r="2" fill="#EAB308" opacity="0.6"/>
+  <circle cx="1050" cy="480" r="2" fill="#EAB308" opacity="0.5"/>
+  <circle cx="300" cy="580" r="1.5" fill="#FCD34D" opacity="0.7"/>
+  <circle cx="900" cy="550" r="1.5" fill="#FCD34D" opacity="0.6"/>
+</svg>
